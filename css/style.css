@@ -1409,3 +1409,47 @@ backdrop-filter:blur(18px) saturate(125%);
     font-size: 25px;
   }
 }
+@media (max-width: 850px) {
+    .navbar{
+        padding:14px 22px;
+    }
+
+    .logo img{
+        width:85px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero{
+        grid-template-columns:1fr;
+        padding:70px 22px;
+        border-radius:0 0 28px 28px;
+    }
+
+    .hero h1{
+        font-size:36px;
+        line-height:1.15;
+    }
+
+    .hero-text{
+        font-size:16px;
+    }
+
+    .hero-buttons{
+        gap:14px;
+    }
+
+    .btn{
+        padding:13px 22px;
+        font-size:15px;
+    }
+
+    .feature-grid,
+    .results-grid,
+    .testimonial-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
